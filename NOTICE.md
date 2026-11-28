@@ -1,8 +1,8 @@
 # Notice
 
 These files are a converted version of a speech recognition model made by
-NVIDIA. They are published by the leetsay project (GitHub: sudo-csmith), not by
-NVIDIA.
+NVIDIA. They are published by Ninth Lantern LLC for the leetsay project
+(GitHub: sudoleet), not by NVIDIA.
 
 - **Original work:** Parakeet TDT 0.6B (v2 or v3, as named in the release),
   by NVIDIA Corporation.
@@ -19,8 +19,8 @@ NVIDIA.
   own settings. Nothing was retrained or fine-tuned. The steps are in
   convert.py and PROVENANCE.txt.
 - **No endorsement:** NVIDIA has not reviewed, approved or endorsed this
-  conversion, leetsay, or its author. NVIDIA and Parakeet are trademarks of
+  conversion, leetsay, or Ninth Lantern LLC. NVIDIA and Parakeet are trademarks of
   NVIDIA Corporation, named here only to say where the model comes from.
 - **No warranty:** as the licence says, the model is provided "as is", without
   warranties of any kind, by NVIDIA and by the leetsay project. See the
-  disclaimer at https://github.com/sudo-csmith/leetsay-models#disclaimer.
+  disclaimer at https://github.com/sudoleet/leetsay-models#disclaimer.

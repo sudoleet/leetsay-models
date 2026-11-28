@@ -1,8 +1,9 @@
 # leetsay-models
 
 The speech recognition files used by
-[leetsay](https://github.com/sudo-csmith/leetsay), a local dictation app
-for Windows. They are converted, in the open, from NVIDIA's original models.
+[leetsay](https://github.com/sudoleet/leetsay), an offline dictation app
+for Windows and Mac. They are converted, in the open, from NVIDIA's original
+models.
 
 leetsay downloads them only after you agree, and checks every file against a
 SHA-256 fingerprint built into the app before using it. You do not need to
@@ -58,6 +59,8 @@ own file from their official release, checked against its known SHA-256.
 
 Websites linked here are third-party websites that we do not run or control.
 
+sudoleet is a trade name of Ninth Lantern LLC.
+
 ## Disclaimer
 
 - **Not made, reviewed or endorsed by NVIDIA or the Silero Team.** This is an
@@ -100,4 +103,4 @@ Websites linked here are third-party websites that we do not run or control.
 ## Problems
 
 If you find a security problem in these files, please report it privately,
-as described in leetsay's [SECURITY.md](https://github.com/sudo-csmith/leetsay/blob/main/SECURITY.md).
+as described in leetsay's [SECURITY.md](https://github.com/sudoleet/leetsay/blob/main/SECURITY.md).
